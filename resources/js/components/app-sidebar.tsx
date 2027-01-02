@@ -27,12 +27,12 @@ const mainNavItems: NavItem[] = [
 const footerNavItems: NavItem[] = [
     {
         title: 'Repository',
-        href: 'https://github.com/laravel/react-starter-kit',
+        href: 'https://github.com/lennon-mudenda/tasks-manager.git',
         icon: FolderGit2,
     },
     {
         title: 'Documentation',
-        href: 'https://laravel.com/docs/starter-kits#react',
+        href: 'https://github.com/lennon-mudenda/tasks-manager/blob/main/ReadMe.md',
         icon: BookOpen,
     },
 ];

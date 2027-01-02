@@ -161,7 +161,12 @@ Docker and Docker Compose.
 1. Clone the repository.
 
    ```shell
-   git clone <repository-url>
+   git clone git@github.com:lennon-mudenda/tasks-manager.git
+   
+   # Or 
+   
+   git clone https://github.com/lennon-mudenda/tasks-manager.git
+   
    cd task-manager
    ```
 
