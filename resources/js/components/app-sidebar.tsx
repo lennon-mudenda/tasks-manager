@@ -32,7 +32,7 @@ const footerNavItems: NavItem[] = [
     },
     {
         title: 'Documentation',
-        href: 'https://github.com/lennon-mudenda/tasks-manager.git',
+        href: 'https://github.com/lennon-mudenda/tasks-manager/blob/main/ReadMe.md',
         icon: BookOpen,
     },
 ];
