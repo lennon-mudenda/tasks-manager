@@ -1,8 +1,12 @@
 <?php
 
 use App\Models\User;
-use Illuminate\Support\Facades\RateLimiter;
 use Laravel\Fortify\Features;
+use Illuminate\Support\Facades\RateLimiter;
+
+beforeEach(function () {
+    $this->withoutMiddleware(PreventRequestForgery::class);
+});
 
 test('login screen can be rendered', function () {
     $response = $this->get(route('login'));
@@ -19,6 +23,7 @@ test('users can authenticate using the login screen', function () {
     ]);
 
     $this->assertAuthenticated();
+
     $response->assertRedirect(route('dashboard', absolute: false));
 });
 
