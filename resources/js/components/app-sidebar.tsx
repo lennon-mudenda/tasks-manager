@@ -18,7 +18,7 @@ import type { NavItem } from '@/types';
 
 const mainNavItems: NavItem[] = [
     {
-        title: 'Dashboard',
+        title: 'TaskManager',
         href: dashboard(),
         icon: LayoutGrid,
     },
