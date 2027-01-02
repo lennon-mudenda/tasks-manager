@@ -32,8 +32,8 @@ class Task extends Model
     public static function getDefaultPriority(int $user_id, ?int $project_id): int
     {
         return self::query()
-                ->where('user_id', $userId)
-                ->where('project_id', $projectId)
+                ->where('user_id', $user_id)
+                ->where('project_id', $project_id)
                 ->max('priority') + 1;
     }
 }
